@@ -1,0 +1,28 @@
+/* Import Inconsolata font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;700&display=swap');
+
+/* Apply Inconsolata to entire page */
+body {
+  font-family: 'Inconsolata', monospace;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Two-column container */
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Individual columns */
+.column {
+  padding: 15px;
+}
+
+/* Optional: Make it responsive - stack on small screens */
+@media (max-width: 768px) {
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+}
